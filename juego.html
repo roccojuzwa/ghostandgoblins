@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ghost And Goblins - Videojuego</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <nav class="navbar navbar-expand-lg bg-black border-bottom border-danger border-3 sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-warning" href="index.html">
+        <i class="bi bi-controller me-2 text-danger"></i>Ghost And Goblins
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="aventura.html">Aventura Gráfica</a></li>
+          <li class="nav-item"><a class="nav-link active text-warning fw-semibold" href="juego.html">Videojuego</a></li>
+          <li class="nav-item"><a class="nav-link" href="creadores.html">Creadores</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5 text-center flex-grow-1">
+    <h1 class="mb-3 text-warning">Videojuego</h1>
+
+    <div class="p5-container mb-4">
+      <iframe src="app-juego/index.html" width="800" height="400" title="Videojuego p5.js"></iframe>
+    </div>
+
+    <div class="text-center">
+      <a href="app-juego/index.html" target="_blank" class="btn btn-danger btn-lg px-4 shadow">
+        <i class="bi bi-arrows-fullscreen me-2"></i>Abrir Videojuego en pantalla completa
+      </a>
+    </div>
+  </main>
+
+  <footer class="bg-black text-secondary text-center py-3 border-top border-danger border-3 mt-auto">
+    <div class="container">
+      <small>TP Final Parte 3 - PMIW Comision 4 - Docente: Leonardo Garay</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
